@@ -21,8 +21,7 @@ she/her/any
 # Development Environment
 
 - Code Editor: [Helix](https://github.com/StarlightSora/starlightsora/blob/main/configs/helix) or Visual Studio Code
-- OS: Windows 11 or Ubuntu Budgie 26.04
-- Shell: bash
+- OS: Windows 11 or Linux Mint Debian Edition 7
 
 # Other Stuff I Do (sometimes)
 
