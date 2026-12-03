@@ -20,7 +20,7 @@ she/her/any
 
 # Development Environment
 
-- Code Editor: [Helix](https://github.com/StarlightSora/starlightsora/blob/main/configs/helix), Kate or Visual Studio Code
+- Code Editor: [Helix](https://github.com/StarlightSora/configs/tree/main/src/helix), [Kate](https://github.com/StarlightSora/configs/tree/main/src/kate) or Visual Studio Code
 - OS: Windows 11 or Linux Mint Debian Edition 7
 
 # Other Stuff I Do (sometimes)
